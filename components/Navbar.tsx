@@ -32,7 +32,7 @@ const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate, cartItemCount,
           {/* Logo */}
           <div className="flex-shrink-0 flex items-center cursor-pointer" onClick={() => handleNavClick('home')}>
             <ShoppingBag className="h-8 w-8 text-primary" />
-            <span className="ml-2 text-xl font-bold text-gray-900">MJFashionMart</span>
+            <span className="ml-2 text-xl font-bold text-gray-900">GrokMemes Shoppe</span>
           </div>
 
           {/* Desktop Menu */}

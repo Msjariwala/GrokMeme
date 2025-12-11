@@ -7,10 +7,10 @@ import { db } from '../services/firebase';
 export const AboutUs: React.FC = () => (
   <div className="max-w-4xl mx-auto px-4 py-16 sm:px-6 lg:px-8">
     <div className="text-center">
-      <h2 className="text-3xl font-extrabold text-gray-900 sm:text-4xl">About MJFashionMart</h2>
+      <h2 className="text-3xl font-extrabold text-gray-900 sm:text-4xl">About GrokMemePage</h2>
       <p className="mt-4 text-lg text-gray-500">
-        We believe that good design should be accessible to everyone. 
-        MJFashionMart was founded in 2024 with a simple mission: to curate high-quality, aesthetically pleasing products that elevate everyday life.
+        We believe that good Memes should be accessible to everyone. 
+        GrokMemes was founded in 2025 with a simple mission: to To add joy to everyday life of the students.
       </p>
     </div>
     <div className="mt-16 bg-white overflow-hidden shadow rounded-lg">
@@ -19,8 +19,7 @@ export const AboutUs: React.FC = () => (
         <h3 className="text-lg leading-6 font-medium text-gray-900">Our Story</h3>
         <div className="mt-2 max-w-xl text-sm text-gray-500">
           <p>
-            Started by a team of design enthusiasts and engineers, we wanted to bridge the gap between functionality and beauty. 
-            We utilize cutting-edge AI technology to help you find exactly what you need, when you need it.
+            Started by a team of design enthusiasts and engineers, we wanted to bridge the gap between Emotions and Lifestyle. 
           </p>
         </div>
       </div>
@@ -84,7 +83,7 @@ export const ContactUs: React.FC = () => {
                 <Mail className="h-6 w-6 text-gray-400" aria-hidden="true" />
               </div>
               <div className="ml-3 text-base text-gray-500">
-                <p>support@mjfashionmart.com</p>
+                <p>support@GrokMemes.com</p>
               </div>
             </div>
             <div className="mt-6 flex">
@@ -92,8 +91,8 @@ export const ContactUs: React.FC = () => {
                 <MapPin className="h-6 w-6 text-gray-400" aria-hidden="true" />
               </div>
               <div className="ml-3 text-base text-gray-500">
-                <p>123 Innovation Dr.</p>
-                <p className="mt-1">San Francisco, CA 94103</p>
+                <p>Team Meme</p>
+                <p className="mt-1">Christ University, Bangalore</p>
               </div>
             </div>
           </div>

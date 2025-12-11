@@ -24,7 +24,7 @@ const Cart: React.FC<CartProps> = ({ isOpen, onClose, items, onUpdateQuantity, o
           <div className="h-full flex flex-col bg-white shadow-xl">
             <div className="flex-1 py-6 overflow-y-auto px-4 sm:px-6">
               <div className="flex items-start justify-between">
-                <h2 className="text-lg font-medium text-gray-900">Shopping cart</h2>
+                <h2 className="text-lg font-medium text-gray-900">Shopping cart - Meme collections</h2>
                 <div className="ml-3 h-7 flex items-center">
                   <button
                     onClick={onClose}

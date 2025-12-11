@@ -30,9 +30,9 @@ const ProductList: React.FC<ProductListProps> = ({ onAddToCart }) => {
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-8 space-y-4 md:space-y-0">
         <div>
-          <h2 className="text-3xl font-extrabold text-gray-900">Catalog</h2>
+          <h2 className="text-3xl font-extrabold text-gray-900">Meme Catalog</h2>
           <p className="mt-1 text-sm text-gray-500">
-            Showing {filteredProducts.length} products
+            Showing {filteredProducts.length} Meme Catalog
           </p>
         </div>
 
